@@ -1,0 +1,77 @@
+{
+  "email": {
+    "recipient": "torstenblodgett@gmail.com",
+    "sender_env_var": "GMAIL_SENDER"
+  },
+  "delivery_time": "06:30",
+  "timezone": "America/Toronto",
+  "impact_threshold": "Medium",
+  "max_items_per_section": 5,
+  "max_stories_for_claude": 25,
+  "regions": ["Canada", "US"],
+  "sections": {
+    "aritzia_and_peers": true,
+    "mall_and_landlords": true,
+    "consumer_and_retail_pulse": true,
+    "macro_and_markets": true,
+    "retail_real_estate": true
+  },
+  "keywords": {
+    "aritzia": [
+      "Aritzia", "ATZ.TO", "ATZ", "Jennifer Wong", "Brian Hill",
+      "Wilfred", "TNA", "Sunday Best", "Super Puff", "Tna Store"
+    ],
+    "peers": [
+      "Zara", "Inditex", "H&M", "Anthropologie", "Free People",
+      "Madewell", "Reformation", "COS", "Club Monaco",
+      "Lululemon", "LULU", "Nordstrom", "SSENSE", "Reiss",
+      "Other Stories", "Massimo Dutti", "Banana Republic",
+      "Everlane", "Sandro", "Maje", "Allbirds"
+    ],
+    "mall_and_landlords": [
+      "Cadillac Fairview", "Oxford Properties", "RioCan",
+      "Simon Property Group", "Brookfield Properties", "CBRE retail",
+      "mall traffic", "foot traffic", "retail vacancy",
+      "shopping center", "shopping centre", "CF Rideau",
+      "Pacific Centre", "Yorkdale", "Chinook Centre",
+      "West Edmonton Mall", "Metrotown", "Scarborough Town Centre"
+    ],
+    "consumer": [
+      "consumer sentiment", "retail sales", "discretionary spending",
+      "apparel sales", "fashion retail", "luxury retail",
+      "Gen Z spending", "millennial spending", "consumer confidence",
+      "holiday spending", "back to school", "clothing sales",
+      "fashion week", "athleisure", "casualwear"
+    ],
+    "macro": [
+      "Bank of Canada rate", "Federal Reserve", "inflation Canada",
+      "USD CAD", "interest rates", "tariffs apparel",
+      "consumer confidence index", "GDP Canada", "unemployment Canada",
+      "recession Canada", "cotton prices", "import tariffs",
+      "trade war Canada", "USMCA", "polyester prices"
+    ],
+    "real_estate": [
+      "retail real estate", "commercial real estate",
+      "retail lease", "flagship store", "store openings",
+      "store closures", "retail expansion Canada",
+      "high street retail", "luxury retail space",
+      "pop-up retail", "retail square footage"
+    ]
+  },
+  "rss_feeds": [
+    "https://news.google.com/rss/search?q=Aritzia+stock+earnings+retail&hl=en-CA&gl=CA&ceid=CA:en",
+    "https://news.google.com/rss/search?q=Cadillac+Fairview+Oxford+Properties+mall+Canada&hl=en-CA&gl=CA&ceid=CA:en",
+    "https://news.google.com/rss/search?q=Canada+retail+fashion+apparel+consumer+spending&hl=en-CA&gl=CA&ceid=CA:en",
+    "https://news.google.com/rss/search?q=Bank+of+Canada+interest+rate+consumer&hl=en-CA&gl=CA&ceid=CA:en",
+    "https://news.google.com/rss/search?q=Zara+Lululemon+Nordstrom+fashion+retail+earnings&hl=en&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=US+retail+sales+apparel+consumer+discretionary&hl=en&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=tariffs+apparel+fashion+clothing+import&hl=en&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=shopping+mall+foot+traffic+retail+vacancy&hl=en&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=retail+real+estate+flagship+store+opening+closing&hl=en&gl=US&ceid=US:en",
+    "https://www.retaildive.com/feeds/news/",
+    "https://chainstoreage.com/rss.xml",
+    "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",
+    "https://financialpost.com/feed",
+    "https://feeds.feedburner.com/retailwire/RoWZ"
+  ]
+}

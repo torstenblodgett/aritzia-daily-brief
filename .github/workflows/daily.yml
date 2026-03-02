@@ -1,0 +1,53 @@
+name: Aritzia Daily Brief
+
+on:
+  schedule:
+    # ─────────────────────────────────────────────────────────────────
+    # 6:30 AM Eastern Standard Time (UTC-5)  →  11:30 UTC
+    # Weekdays only (Mon-Fri).
+    #
+    # NOTE: GitHub Actions cron runs in UTC.
+    # During Eastern Daylight Time (Mar-Nov, UTC-4) this fires at 7:30 AM ET.
+    # To keep it at 6:30 AM EDT in summer, change to: "30 10 * * 1-5"
+    # ─────────────────────────────────────────────────────────────────
+    - cron: '30 11 * * 1-5'
+
+  # Lets you trigger a run manually from the GitHub Actions UI
+  workflow_dispatch:
+
+jobs:
+  send-brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      # ── Checkout ────────────────────────────────────────────────────
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # ── Python setup ────────────────────────────────────────────────
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      # ── Dependencies ────────────────────────────────────────────────
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # ── Run pipeline ────────────────────────────────────────────────
+      - name: Run daily brief pipeline
+        env:
+          # ─────────────────────────────────────────────────────────────
+          # Add these three secrets in your repo:
+          #   Settings → Secrets and variables → Actions → New repository secret
+          #
+          #   ANTHROPIC_API_KEY   your Claude API key (starts with sk-ant-)
+          #   GMAIL_SENDER        sender Gmail address  e.g. you@gmail.com
+          #   GMAIL_APP_PASSWORD  16-char Google App Password (NOT your login password)
+          # ─────────────────────────────────────────────────────────────
+          ANTHROPIC_API_KEY:   ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_SENDER:        ${{ secrets.GMAIL_SENDER }}
+          GMAIL_APP_PASSWORD:  ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python main.py
